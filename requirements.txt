@@ -1,0 +1,15 @@
+tensorflow-cpu==2.22.0
+scikit-learn==1.9.1
+numpy==2.5.4
+pandas==3.0.6
+scipy
+joblib
+openpyxl==3.1.5
+matplotlib==3.11.2
+fastapi==0.168.0
+uvicorn>=0.30
+anthropic==2.20.0
+mem0ai==2.2.1
+httpx>=0.27
+pytest>=8
+streamlit>=1.40,<2

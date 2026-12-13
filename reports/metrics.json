@@ -1,0 +1,16 @@
+{
+  "model_version": "20261213-144818-700798",
+  "test_rows": 3080,
+  "accuracy": 0.9217532467532468,
+  "macro_f1": 0.922015505703239,
+  "top3_accuracy": 0.9824675324675325,
+  "baseline_logreg_accuracy": 0.9084415584415585,
+  "expected_calibration_error": 0.012074007408378957,
+  "threshold": 0.59,
+  "coverage": 0.9243506493506494,
+  "accepted_accuracy": 0.9560941341763259,
+  "off_topic_rows": 1000,
+  "off_topic_sent_to_human": 0.859,
+  "latency_p50_ms": 4.043031499975314,
+  "latency_p95_ms": 6.106689100033691
+}
